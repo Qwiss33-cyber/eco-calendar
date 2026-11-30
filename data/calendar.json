@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "ForexFactory",
-    "updated_utc": "2026-11-30T02:21:41Z",
+    "updated_utc": "2026-11-30T11:53:57Z",
     "reason": "regular_update",
     "this_week": 106,
     "last_week": 106,
@@ -1019,7 +1019,7 @@
     {
       "title": "Net Lending to Individuals m/m",
       "country": "GBP",
-      "date": "2026-11-30T04:30:00-05:00",
+      "date": "2026-11-30T04:32:00-05:00",
       "impact": "Low",
       "forecast": "5.6B",
       "previous": "5.8B"
