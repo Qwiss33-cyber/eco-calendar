@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "ForexFactory",
-    "updated_utc": "2026-12-01T16:18:13Z",
+    "updated_utc": "2026-12-02T13:56:25Z",
     "reason": "regular_update",
     "this_week": 107,
     "last_week": 106,
@@ -1445,7 +1445,7 @@
       "country": "USD",
       "date": "2026-12-02T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "0.3M",
+      "forecast": "1.0M",
       "previous": "1.1M"
     },
     {
@@ -1573,7 +1573,7 @@
       "country": "USD",
       "date": "2026-12-03T08:30:00-05:00",
       "impact": "Low",
-      "forecast": "190K",
+      "forecast": "192K",
       "previous": "189K"
     },
     {
@@ -1581,7 +1581,7 @@
       "country": "USD",
       "date": "2026-12-03T09:45:00-05:00",
       "impact": "Low",
-      "forecast": "54.8",
+      "forecast": "54.7",
       "previous": "54.7"
     },
     {
@@ -1605,7 +1605,7 @@
       "country": "USD",
       "date": "2026-12-03T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "-21B",
       "previous": "-24B"
     },
     {
@@ -1669,7 +1669,7 @@
       "country": "USD",
       "date": "2026-12-04T08:30:00-05:00",
       "impact": "High",
-      "forecast": "94K",
+      "forecast": "92K",
       "previous": "165K"
     },
     {
