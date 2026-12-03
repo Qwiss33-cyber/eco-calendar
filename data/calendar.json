@@ -1,11 +1,11 @@
 {
   "meta": {
     "source": "ForexFactory",
-    "updated_utc": "2026-12-02T13:56:25Z",
+    "updated_utc": "2026-12-03T16:11:16Z",
     "reason": "regular_update",
-    "this_week": 107,
+    "this_week": 106,
     "last_week": 106,
-    "total": 213
+    "total": 212
   },
   "events": [
     {
@@ -1545,14 +1545,6 @@
       "previous": "2.5%"
     },
     {
-      "title": "French 10-y Bond Auction",
-      "country": "EUR",
-      "date": "2026-12-03T05:18:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "title": "Challenger Job Cuts y/y",
       "country": "USD",
       "date": "2026-12-03T05:30:00-05:00",
@@ -1605,7 +1597,7 @@
       "country": "USD",
       "date": "2026-12-03T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "-21B",
+      "forecast": "-22B",
       "previous": "-24B"
     },
     {
