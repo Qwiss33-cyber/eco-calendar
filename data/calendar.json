@@ -1,11 +1,11 @@
 {
   "meta": {
     "source": "ForexFactory",
-    "updated_utc": "2026-12-08T11:11:33Z",
+    "updated_utc": "2026-12-08T22:21:01Z",
     "reason": "regular_update",
-    "this_week": 104,
+    "this_week": 105,
     "last_week": 103,
-    "total": 207
+    "total": 208
   },
   "events": [
     {
@@ -1123,18 +1123,18 @@
     {
       "title": "ADP Weekly Employment Change",
       "country": "USD",
-      "date": "2026-12-08T08:15:00-05:00",
+      "date": "2026-12-08T08:14:00-05:00",
       "impact": "Low",
       "forecast": "",
-      "previous": ""
+      "previous": "21.0K"
     },
     {
       "title": "ADP Weekly Employment Change",
       "country": "USD",
-      "date": "2026-12-08T08:16:00-05:00",
+      "date": "2026-12-08T08:15:00-05:00",
       "impact": "Low",
       "forecast": "",
-      "previous": "21.0K"
+      "previous": "16.5K"
     },
     {
       "title": "Trade Balance",
@@ -1167,6 +1167,14 @@
       "impact": "Low",
       "forecast": "-119.3B",
       "previous": "-105.0B"
+    },
+    {
+      "title": "Treasury Sec Bessent Speaks",
+      "country": "USD",
+      "date": "2026-12-08T09:30:00-05:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
     },
     {
       "title": "10-y Bond Auction",
@@ -1317,7 +1325,7 @@
       "country": "USD",
       "date": "2026-12-09T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "1.5M",
       "previous": "3.3M"
     },
     {
@@ -1493,7 +1501,7 @@
       "country": "USD",
       "date": "2026-12-10T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "-27B",
       "previous": "-24B"
     },
     {
