@@ -1,11 +1,11 @@
 {
   "meta": {
     "source": "ForexFactory",
-    "updated_utc": "2026-12-11T03:00:59Z",
+    "updated_utc": "2026-12-11T19:12:02Z",
     "reason": "regular_update",
-    "this_week": 105,
+    "this_week": 103,
     "last_week": 103,
-    "total": 208
+    "total": 206
   },
   "events": [
     {
@@ -1583,22 +1583,6 @@
       "impact": "Low",
       "forecast": "-0.2%",
       "previous": "1.2%"
-    },
-    {
-      "title": "M2 Money Supply y/y",
-      "country": "CNY",
-      "date": "2026-12-11T04:03:00-05:00",
-      "impact": "Low",
-      "forecast": "7.1%",
-      "previous": "7.1%"
-    },
-    {
-      "title": "New Loans",
-      "country": "CNY",
-      "date": "2026-12-11T04:03:00-05:00",
-      "impact": "Low",
-      "forecast": "220B",
-      "previous": "-100B"
     },
     {
       "title": "Consumer Inflation Expectations",
