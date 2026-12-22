@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "ForexFactory",
-    "updated_utc": "2026-12-22T01:40:51Z",
+    "updated_utc": "2026-12-22T07:56:06Z",
     "reason": "regular_update",
     "this_week": 50,
     "last_week": 49,
@@ -505,14 +505,6 @@
       "previous": "0.4%"
     },
     {
-      "title": "Foreign Direct Investment ytd/y",
-      "country": "CNY",
-      "date": "2026-12-22T02:02:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-2.4%"
-    },
-    {
       "title": "ADP Weekly Employment Change",
       "country": "USD",
       "date": "2026-12-22T08:15:00-05:00",
@@ -567,6 +559,14 @@
       "impact": "Low",
       "forecast": "",
       "previous": ""
+    },
+    {
+      "title": "Foreign Direct Investment ytd/y",
+      "country": "CNY",
+      "date": "2026-12-23T02:02:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-2.4%"
     },
     {
       "title": "UBS Economic Expectations",
