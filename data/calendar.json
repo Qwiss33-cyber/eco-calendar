@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "ForexFactory",
-    "updated_utc": "2026-12-23T23:57:52Z",
+    "updated_utc": "2026-12-24T04:45:55Z",
     "reason": "regular_update",
     "this_week": 51,
     "last_week": 49,
@@ -691,7 +691,7 @@
     {
       "title": "BOJ Gov Ueda Speaks",
       "country": "JPY",
-      "date": "2026-12-23T20:05:00-05:00",
+      "date": "2026-12-23T22:44:00-05:00",
       "impact": "High",
       "forecast": "",
       "previous": ""
