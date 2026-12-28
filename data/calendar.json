@@ -1,11 +1,11 @@
 {
   "meta": {
     "source": "ForexFactory",
-    "updated_utc": "2026-12-28T10:03:37Z",
+    "updated_utc": "2026-12-28T20:43:21Z",
     "reason": "regular_update",
-    "this_week": 37,
+    "this_week": 38,
     "last_week": 37,
-    "total": 74
+    "total": 75
   },
   "events": [
     {
@@ -375,6 +375,14 @@
       "impact": "Low",
       "forecast": "0.5%",
       "previous": "0.9%"
+    },
+    {
+      "title": "President Trump Speaks",
+      "country": "USD",
+      "date": "2026-12-28T09:30:00-05:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
     },
     {
       "title": "HPI m/m",
